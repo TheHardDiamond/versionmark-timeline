@@ -4,9 +4,9 @@
     "name": "魔兽世界",
     "category": "games",
     "metric": "version",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-15",
     "description": "现代版内容补丁的主次编号，采用北美正式服维护上线日；不混入怀旧服或资料片开服日期。",
-    "coverage": "精选可核实的版本里程碑，更新至 12.1.5。",
+    "coverage": "精选可核实的版本里程碑，更新至 12.1.7。",
     "points": [
       {
         "date": "2023-11-07",
@@ -55,6 +55,13 @@
         "version": "12.1.5",
         "value": 12.1,
         "source": "https://worldofwarcraft.blizzard.com/en-us/news/24307306",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-12-01",
+        "version": "12.1.7",
+        "value": 12.1,
+        "source": "https://blizzard.gamespress.com/en/Kit/Details/wowmidnight1217",
         "releaseKind": "stable"
       }
     ]

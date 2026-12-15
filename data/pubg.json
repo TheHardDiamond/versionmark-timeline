@@ -4,9 +4,9 @@
     "name": "PUBG",
     "category": "games",
     "metric": "version",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-15",
     "description": "PUBG: BATTLEGROUNDS 的 PC 正式服补丁编号；取官方维护日，非公告日或主机服日期。",
-    "coverage": "首版核实 Update 30.1、35.1、40.1 三个里程碑，未穷举所有补丁。",
+    "coverage": "精选 Update 30.1、35.1、40.1、44.1、44.2 里程碑，未穷举所有补丁。",
     "points": [
       {
         "date": "2024-06-12",
@@ -27,6 +27,20 @@
         "version": "40.1",
         "value": 40.1,
         "source": "https://pubg.com/en/news/9690",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-11-04",
+        "version": "44.1",
+        "value": 44.1,
+        "source": "https://pubg.com/en/news/11338",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-12-02",
+        "version": "44.2",
+        "value": 44.2,
+        "source": "https://pubg.com/en/news/11419",
         "releaseKind": "stable"
       }
     ]

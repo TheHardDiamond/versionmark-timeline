@@ -4,9 +4,9 @@
     "name": "MCJE 资源包版本",
     "category": "games",
     "metric": "pack",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-15",
     "description": "正式 Java Edition 对应的资源包格式号，不是游戏版本号；与数据包格式号分别记录。",
-    "coverage": "已核实 1.21、1.21.5、1.21.9、1.21.11、26.1、26.3 的格式变更里程碑，未穷举中间补丁与实验格式。",
+    "coverage": "已核实 1.21、1.21.5、1.21.9、1.21.11、26.1、26.2、26.3、26.4 的格式变更里程碑，未穷举中间补丁与实验格式。",
     "points": [
       {
         "date": "2024-06-13",
@@ -49,12 +49,28 @@
         "relatedVersion": "26.1"
       },
       {
+        "date": "2026-06-16",
+        "version": "88.0",
+        "value": 88,
+        "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-2",
+        "releaseKind": "stable",
+        "relatedVersion": "26.2"
+      },
+      {
         "date": "2026-09-15",
         "version": "97.1",
         "value": 97.1,
         "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3",
         "releaseKind": "stable",
         "relatedVersion": "26.3"
+      },
+      {
+        "date": "2026-12-08",
+        "version": "104.0",
+        "value": 104,
+        "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+        "releaseKind": "stable",
+        "relatedVersion": "26.4"
       }
     ]
   }
