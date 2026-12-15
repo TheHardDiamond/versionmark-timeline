@@ -4,9 +4,9 @@
     "name": "Warframe",
     "category": "games",
     "metric": "version",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-15",
     "description": "PC 主更新编号；日期采用正式补丁发布日，不使用宣传片发布日期。",
-    "coverage": "精选可核实的版本里程碑，更新至 44.1。",
+    "coverage": "精选可核实的版本里程碑，更新至 45.0。",
     "points": [
       {
         "date": "2023-10-18",
@@ -69,6 +69,13 @@
         "version": "44.1",
         "value": 44.1,
         "source": "https://www.warframe.com/en/patch-notes/psn/44-1-0",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-12-09",
+        "version": "45.0",
+        "value": 45,
+        "source": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
         "releaseKind": "stable"
       }
     ]

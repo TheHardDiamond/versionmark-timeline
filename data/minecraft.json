@@ -4,7 +4,7 @@
     "name": "Minecraft Java",
     "category": "games",
     "metric": "version",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-15",
     "description": "Java Edition 正式发布版本；主次编号按小数绘图，所以 1.10 会低于 1.9。",
     "coverage": "2011–2026 已核实的正式发布里程碑；省略多数补丁。旧版本使用官方发布清单，已知构建日期与正式上线不一致的版本使用发布公告。",
     "points": [
@@ -114,10 +114,24 @@
         "releaseKind": "stable"
       },
       {
+        "date": "2026-06-16",
+        "version": "26.2",
+        "value": 26.2,
+        "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-2",
+        "releaseKind": "stable"
+      },
+      {
         "date": "2026-09-15",
         "version": "26.3",
         "value": 26.3,
         "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-12-08",
+        "version": "26.4",
+        "value": 26.4,
+        "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
         "releaseKind": "stable"
       }
     ]

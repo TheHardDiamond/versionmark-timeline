@@ -4,9 +4,9 @@
     "name": "Dota 2",
     "category": "games",
     "metric": "version",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-15",
     "description": "Gameplay Update 编号；日期按 Valve 在 Steam 发布上线公告的页面日期。",
-    "coverage": "精选可核实的版本里程碑，更新至 7.41f。",
+    "coverage": "精选可核实的版本里程碑，更新至 7.42a。",
     "points": [
       {
         "date": "2023-04-20",
@@ -48,6 +48,20 @@
         "version": "7.41f",
         "value": 7.41,
         "source": "https://www.dota2.com/newsentry/677383425371407609?l=english",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-11-18",
+        "version": "7.42",
+        "value": 7.42,
+        "source": "https://www.dota2.com/newsentry/689773669992367212?l=english",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-11-24",
+        "version": "7.42a",
+        "value": 7.42,
+        "source": "https://www.dota2.com/newsentry/689774670193362169?l=english",
         "releaseKind": "stable"
       }
     ]
