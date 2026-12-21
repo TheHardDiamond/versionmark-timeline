@@ -4,9 +4,9 @@
     "name": "Fortnite",
     "category": "games",
     "metric": "version",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-22",
     "description": "Fortnite 生态更新编号，不是赛季序号；日期取补丁实际发布日。",
-    "coverage": "精选可核实的版本里程碑，更新至 44.00。",
+    "coverage": "精选可核实的版本里程碑，更新至 44.10。",
     "points": [
       {
         "date": "2023-06-09",
@@ -69,6 +69,13 @@
         "version": "44.00",
         "value": 44,
         "source": "https://dev.epicgames.com/documentation/fortnite/44-00-fortnite-ecosystem-updates-and-release-notes",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-12-17",
+        "version": "44.10",
+        "value": 44.1,
+        "source": "https://dev.epicgames.com/documentation/en-us/fortnite/44-10-fortnite-ecosystem-updates-and-release-notes",
         "releaseKind": "stable"
       }
     ]
