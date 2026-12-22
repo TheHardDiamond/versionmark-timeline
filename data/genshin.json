@@ -4,9 +4,9 @@
     "name": "原神",
     "category": "games",
     "metric": "version",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-22",
     "description": "正式更新的版本号，日期采用全球更新上线日。",
-    "coverage": "精选可核实的版本里程碑，更新至 7.2。 Luna 系列按官方名称发布，未擅自折算为数字版本。",
+    "coverage": "精选可核实的版本里程碑，更新至 7.3。 Luna 系列按官方名称发布，未擅自折算为数字版本。",
     "points": [
       {
         "date": "2021-07-21",
@@ -83,6 +83,13 @@
         "version": "7.2",
         "value": 7.2,
         "source": "https://genshin.hoyoverse.com/en/news/detail/167131",
+        "releaseKind": "stable"
+      },
+      {
+        "date": "2026-12-16",
+        "version": "7.3",
+        "value": 7.3,
+        "source": "https://genshin.hoyoverse.com/en/news/detail/168359",
         "releaseKind": "stable"
       }
     ]
